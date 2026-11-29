@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Discord on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/discord/</link><description>Recent content in Discord on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/discord/index.xml" rel="self" type="application/rss+xml"/><item><title>Analecta</title><link>https://nicolevanderhoeven.com/projects/analecta/</link><pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate><guid>https://nicolevanderhoeven.com/projects/analecta/</guid><description>&lt;p&gt;&lt;strong&gt;Analecta&lt;/strong&gt; is a Discord bot for a Pathfinder 2e gaming group. It answers rules questions with a link to the source on &lt;a href="https://2e.aonprd.com"&gt;Archives of Nethys&lt;/a&gt;, and answers questions about the group&amp;rsquo;s campaign from an exported folder of Markdown notes. It is not published, endorsed, or specifically approved by Paizo.&lt;/p&gt;
+&lt;h2 id="who-its-for"&gt;Who it&amp;rsquo;s for&lt;/h2&gt;
+&lt;p&gt;Anyone who runs or plays in a Pathfinder 2e game and keeps campaign notes in Markdown (for example, in &lt;a href="https://obsidian.md"&gt;Obsidian&lt;/a&gt;). The repository includes a set-up-from-scratch guide for running your own copy.&lt;/p&gt;
+&lt;h2 id="what-it-does"&gt;What it does&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Rules answers with sources.&lt;/strong&gt; It looks rules up live on Archives of Nethys and links to the exact page.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Campaign questions from your notes.&lt;/strong&gt; It searches and reads the exported notes, and can follow links between notes to answer questions about people and relationships.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dice and character sheets.&lt;/strong&gt; Slash commands handle these in plain code, without a language model.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Corrections from the group.&lt;/strong&gt; Players can correct an answer, and later answers take the correction into account.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Control over what it can see.&lt;/strong&gt; What the bot knows is decided by what the export script writes, so hidden notes and secret sections never reach it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="how-its-built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
+&lt;p&gt;It is a Python bot that runs as a service on a small server. Campaign notes are exported from a local folder and synced to the server, and an OpenAI model writes the answers. The model sits behind a small provider interface, so it can be swapped.&lt;/p&gt;
+&lt;h2 id="links"&gt;Links&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/nicolevanderhoeven/analecta"&gt;Source code on GitHub&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

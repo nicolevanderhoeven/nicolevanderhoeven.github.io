@@ -132,7 +132,21 @@
 &lt;/ul&gt;
 &lt;h2 id="how-its-built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
 &lt;p&gt;Everything is written in Go and runs locally with Docker.&lt;/p&gt;
+&lt;h2 id="data"&gt;Data&lt;/h2&gt;
+&lt;p&gt;The games and their grades are public, under CC BY 4.0:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/datasets/nicolevdh/observability-gambit"&gt;observability-gambit&lt;/a&gt; on Hugging Face: 2,200 games, 78,744 agent moves and 22,272 positions.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/datasets/nicolevdh/kaggle-game-arena-chess-graded"&gt;kaggle-game-arena-chess-graded&lt;/a&gt; on Hugging Face: Kaggle Game Arena chess moves graded with Stockfish, 946,931 moves and 631,813 positions.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/nicolevanderhoeven/gambit-data"&gt;gambit-data&lt;/a&gt; on GitHub: the raw recordings.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="the-talk"&gt;The talk&lt;/h2&gt;
+&lt;p&gt;Sonal and I presented the project at Open Source Summit Japan 2026 in Tokyo. The &lt;a href="https://gra.fan/gambitslides"&gt;slides&lt;/a&gt; are on Grafana Play, and there&amp;rsquo;s a &lt;a href="https://nicolevanderhoeven.com/blog/20261207-observability-gambit-open-source-summit-japan/"&gt;write-up&lt;/a&gt;.&lt;/p&gt;
 &lt;h2 id="links"&gt;Links&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/sonalgaud12/Observability-Gambit"&gt;Source code on GitHub&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://gambit.gra.fan"&gt;Play and explore the game&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://gra.fan/gambitslides"&gt;Slides on Grafana Play&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/datasets/nicolevdh/observability-gambit"&gt;Dataset: observability-gambit&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/datasets/nicolevdh/kaggle-game-arena-chess-graded"&gt;Dataset: kaggle-game-arena-chess-graded&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/nicolevanderhoeven/gambit-data"&gt;Raw recordings: gambit-data&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>

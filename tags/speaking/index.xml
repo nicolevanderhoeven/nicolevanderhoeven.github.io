@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Speaking on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/speaking/</link><description>Recent content in Speaking on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/speaking/index.xml" rel="self" type="application/rss+xml"/><item><title>The Observability Gambit at Open Source Summit Japan</title><link>https://nicolevanderhoeven.com/blog/20261207-observability-gambit-open-source-summit-japan/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://nicolevanderhoeven.com/blog/20261207-observability-gambit-open-source-summit-japan/</guid><description>&lt;p&gt;Today I gave my talk &lt;strong&gt;The Observability Gambit: Can Traces Predict When an LLM Blunders?&lt;/strong&gt; at Open Source Summit Japan in Tokyo. It was in the Main Hall, from 15:40 to 16:20 JST, and I gave it together with my mentee and co-presenter &lt;a href="https://github.com/sonalgaud12"&gt;Sonal Gaud&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20261207-oss-japan-01-stage.jpg" alt="Nicole van der Hoeven and Sonal Gaud at the Open Source Summit Japan lectern, with The Observability Gambit title slide on the big screen" loading="lazy" decoding="async"&gt;
+&lt;/p&gt;
 &lt;h2 id="the-project"&gt;The project&lt;/h2&gt;
 &lt;p&gt;The Observability Gambit asks one question: can OpenTelemetry traces predict when an LLM blunders? An LLM agent plays chess against Stockfish, and every move it makes is a trace, instrumented with the OpenTelemetry &lt;code&gt;gen_ai.*&lt;/code&gt; semantic conventions. A second Stockfish grades each move, which gives us an objective scoreboard that observability rarely has. Then we ask whether the traces saw the blunder coming.&lt;/p&gt;
 &lt;p&gt;For the full write-up of how it&amp;rsquo;s built, see the &lt;a href="https://nicolevanderhoeven.com/projects/observability-gambit/"&gt;Observability Gambit project page&lt;/a&gt;.&lt;/p&gt;
@@ -32,6 +34,8 @@
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;So, what predicts a blunder best? All three together: context, evaluation, telemetry.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20261207-oss-japan-02-speakers.jpg" alt="Nicole van der Hoeven and Sonal Gaud smiling at the Open Source Summit Japan lectern" loading="lazy" decoding="async"&gt;
+&lt;/p&gt;
 &lt;h2 id="links"&gt;Links&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://gra.fan/gambitslides"&gt;Slides&lt;/a&gt;, on Grafana Play&lt;/li&gt;

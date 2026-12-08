@@ -1,0 +1,70 @@
+/* Kipsake night archive terminal. The palette is the game's own console. No external fonts, no libraries. */
+:root {
+  --bg: #101b1d; --panel: #142326; --term: #0c1719; --ink: #e8e4d3; --muted: #9dada7;
+  --mint: #b7d4b4; --line: #344442; --peach: #efbb98; --alert: #ec8a78;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: var(--bg); color: var(--ink); }
+body { font: 16px/1.45 var(--mono); -webkit-text-size-adjust: 100%; }
+
+/* The Pen may sit in a short iframe (an embed is often about 300px tall), so the output scrolls inside and the prompt stays in view. */
+.term { display: flex; flex-direction: column; height: 100vh; height: 100dvh; min-height: 260px; padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.bar { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.bar h1 { margin: 0; font-size: 15px; letter-spacing: .08em; color: var(--ink); }
+.bar h1 span { color: var(--muted); font-weight: 400; letter-spacing: .02em; margin-left: 6px; }
+.logo { width: 22px; height: 22px; border-radius: 50%; background:
+  linear-gradient(to bottom, #d58a4d 0 55%, transparent 55% 62%, #b7d4b4 62% 72%, transparent 72% 80%, #b7d4b4 80% 90%, transparent 90%); flex: none; }
+
+.out { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 10px 12px; background: var(--term); overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.out:focus-visible { outline: 2px solid var(--peach); outline-offset: -2px; }
+.out p { margin: 0 0 2px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.out .echo { color: var(--mint); margin-top: 8px; }
+.out .err { color: var(--alert); }
+.out .desk { color: var(--peach); }
+.out .dim { color: var(--muted); }
+.out .win { color: var(--ink); border-left: 3px solid var(--mint); padding-left: 8px; margin: 6px 0; }
+.out a { color: var(--peach); font-weight: 700; text-underline-offset: 3px; }
+.out a:focus-visible { outline: 2px solid var(--peach); outline-offset: 2px; }
+
+.nojs { margin: 0; padding: 8px 12px; color: var(--alert); }
+
+.clues { background: var(--panel); border-top: 1px solid var(--line); font-size: 14px; }
+.clues summary { cursor: pointer; padding: 10px 12px; min-height: 44px; color: var(--muted); }
+.clues[open] { max-height: 45%; overflow-y: auto; }
+.clues article { padding: 0 12px 8px; }
+.clues h2 { margin: 6px 0 2px; font-size: 14px; color: var(--mint); }
+.clues p { margin: 0 0 4px; overflow-wrap: anywhere; }
+
+.quick { display: flex; gap: 8px; padding: 6px 12px; background: var(--panel); border-top: 1px solid var(--line); }
+button { font: inherit; color: var(--ink); background: #1a2b2b; border: 1px solid #40544b; border-radius: 6px; padding: 0 14px; min-height: 44px; min-width: 44px; cursor: pointer; }
+button:hover { border-color: var(--mint); }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--peach); outline-offset: 2px; }
+
+.prompt { display: flex; align-items: center; gap: 8px; padding: 8px 12px 10px; background: var(--panel); border-top: 1px solid var(--line); }
+.prompt label { color: var(--mint); white-space: nowrap; }
+.prompt input { flex: 1 1 auto; min-width: 0; min-height: 44px; font: inherit; font-size: 16px; /* 16px stops iOS zooming in on focus */
+  color: var(--ink); background: var(--term); border: 1px solid var(--line); border-radius: 6px; padding: 0 10px; caret-color: var(--peach); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 420px) { .bar h1 span { display: none; } body { font-size: 15px; } }
+@media (forced-colors: active) { button, input, .clues { border: 1px solid CanvasText; } }
+@media (prefers-reduced-motion: no-preference) { .out p { animation: in .12s ease-out; } @keyframes in { from { opacity: 0; } } }
+
+/* An embed (Medium's is about 450-500px tall): give the output the room. */
+@media (max-height: 620px) {
+  .bar { padding: 4px 12px; }
+  .bar h1 { font-size: 13px; }
+  .logo { width: 16px; height: 16px; }
+  .clues summary { min-height: 32px; padding: 5px 12px; font-size: 13px; }
+  .quick { padding: 4px 12px; gap: 6px; }
+  .quick button { min-height: 34px; padding: 0 10px; font-size: 14px; }
+  .prompt { padding: 4px 12px 6px; }
+  .prompt input { min-height: 38px; }
+  .prompt button { min-height: 38px; }
+}
+/* A very short embed (about 300px): also hide the title bar visually, keep it for screen readers. */
+@media (max-height: 420px) {
+  .bar { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); padding: 0; border: 0; }
+}

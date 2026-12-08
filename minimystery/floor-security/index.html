@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Floor Security left a terminal on.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="term" aria-label="Kipsake Floor Security night archive terminal">
+  <header class="bar">
+    <span class="logo" aria-hidden="true"></span>
+    <h1>KIPSAKE <span>Floor Security · Night Archive</span></h1>
+  </header>
+
+  <div id="out" class="out" role="log" aria-live="polite" aria-relevant="additions" tabindex="0"
+       aria-label="Terminal output. Newest lines are at the bottom."></div>
+
+  <noscript><p class="nojs">This terminal needs JavaScript. The clues are in the notices above it.</p></noscript>
+
+  <details class="clues" id="clues">
+    <summary>Clues as plain text</summary>
+    <article>
+      <h2>Kipsake notice · Gentler nights</h2>
+      <p>From 1 March the Sleep Floor trials Procedure Revision 114: two small kindnesses for our Dreamers. One: the lullaby now fades out slowly after 03:00, instead of looping. Two: the door beside the window pods stays unlocked, so no sleeper who stirs is ever trapped. Questions are best saved for the morning, when you won't remember them.</p>
+      <p>Kipsake. Earn while you sleep.</p>
+    </article>
+    <article>
+      <h2>Hush Room log</h2>
+      <p>03:09:41 hush-room employee=june station=12 note="Lullaby at 40% and falling. Sleeper stirred, stood at the window and said to the night supervisor, Mr. Reginald Hale: 'Sorry, I'm not shore I'm allowed to ask. Is that lighthouse always on shift? It never takes a night off.' Told: not our department. Mr. Hale did not laugh. Sleeper hummed. Filed under Revision 114."</p>
+    </article>
+    <article>
+      <h2>Facilities · Sleep Floor · Week 11</h2>
+      <p>Revision 114, station 12: lullaby fade LONG (03:00 to 03:15), window-pod door lock OFF, window film fitted (lighthouse glare). Cocoa supply: adequate. DSO printer: paper jam, tray 2. Again. Reminder: Dreamers are not to be told about any of this. They will not remember it anyway.</p>
+    </article>
+    <article>
+      <h2>Kipsake notice · File update</h2>
+      <p>Procedure Revision 114 is now sealed, and station 12 is closed for maintenance. The window-pod door is locked again. Thank you, Dreamers, for your patience, and thank you to one of you for your contributions to the suggestion box, which we have not read and will not be reading. Nothing further to add.</p>
+      <p>Kipsake. Earn while you sleep.</p>
+    </article>
+  </details>
+
+  <div class="quick" role="group" aria-label="Quick commands">
+    <button type="button" data-cmd="help">help</button>
+    <button type="button" data-cmd="hint">hint</button>
+    <button type="button" data-cmd="clues">clues</button>
+  </div>
+
+  <form id="form" class="prompt" autocomplete="off">
+    <label for="cmd"><span aria-hidden="true">kipsake&gt;</span><span class="sr">Type a command, then press Enter</span></label>
+    <input id="cmd" name="cmd" type="text" inputmode="text" enterkeyhint="send" maxlength="60"
+           autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+    <button type="submit">Send</button>
+  </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

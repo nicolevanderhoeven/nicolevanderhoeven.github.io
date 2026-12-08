@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Collector on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/collector/</link><description>Recent content in Collector on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Fri, 24 Nov 2023 11:47:00 +0100</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/collector/index.xml" rel="self" type="application/rss+xml"/><item><title>How to Use Flow Mode for Grafana Agent (Grafana Office Hours #21)</title><link>https://nicolevanderhoeven.com/blog/20231124-goh21-how-to-use-flow-mode-for-grafana-agent/</link><pubDate>Fri, 24 Nov 2023 11:47:00 +0100</pubDate><guid>https://nicolevanderhoeven.com/blog/20231124-goh21-how-to-use-flow-mode-for-grafana-agent/</guid><description>&lt;p&gt;Senior Software Engineer Matt Durham shows us how to use flow mode for Grafana Agent. Flow mode is a new and better way to install and configure Grafana Agent than the older &amp;ldquo;static mode&amp;rdquo;. Among other things, flow mode&amp;rsquo;s modularity makes it easier to build more complex workflows like traditional data pipelines and allows for more use cases than collecting and processing telemetry.&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/-_SsFLoJvoc?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;h2 id="resources"&gt;Resources&lt;/h2&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: How to Use Flow Mode for Grafana Agent (Grafana Office Hours #21) (loads YouTube)" href="https://www.youtube.com/watch?v=-_SsFLoJvoc" data-yt="-_SsFLoJvoc" data-yt-title="Video: How to Use Flow Mode for Grafana Agent (Grafana Office Hours #21)"&gt;
+&lt;img src="https://i.ytimg.com/vi/-_SsFLoJvoc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: How to Use Flow Mode for Grafana Agent (Grafana Office Hours #21)&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id="resources" data-title="Resources"&gt;Resources&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/grafana/agent"&gt;Grafana Agent repo&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://grafana.com/docs/agent/latest/"&gt;Grafana Agent docs&lt;/a&gt;&lt;/li&gt;

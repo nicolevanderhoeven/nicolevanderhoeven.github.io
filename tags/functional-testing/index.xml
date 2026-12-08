@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Functional Testing on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/functional-testing/</link><description>Recent content in Functional Testing on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Fri, 21 Oct 2022 16:29:35 +0200</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/functional-testing/index.xml" rel="self" type="application/rss+xml"/><item><title>Assertions in k6 (k6 Office Hours #68)</title><link>https://nicolevanderhoeven.com/blog/20221021-koh68-assertions-in-k6/</link><pubDate>Fri, 21 Oct 2022 16:29:35 +0200</pubDate><guid>https://nicolevanderhoeven.com/blog/20221021-koh68-assertions-in-k6/</guid><description>&lt;p&gt;How do you do assertions in k6? CTO Pawel Suwala talks about different ways to implement BDD/TDD in k6, including an assertion library called k6chaijs. We also discuss the differences between checks, thresholds, and assertions.&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/k98Ej3xvTQM?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;h2 id="related-articles"&gt;Related articles&lt;/h2&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: Assertions in k6 (k6 Office Hours #68) (loads YouTube)" href="https://www.youtube.com/watch?v=k98Ej3xvTQM" data-yt="k98Ej3xvTQM" data-yt-title="Video: Assertions in k6 (k6 Office Hours #68)"&gt;
+&lt;img src="https://i.ytimg.com/vi/k98Ej3xvTQM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: Assertions in k6 (k6 Office Hours #68)&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id="related-articles" data-title="Related articles"&gt;Related articles&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://nicolevanderhoeven.com/blog/20220422-koh-51-end-to-end-browser-testing-with-k6/"&gt;End-to-end browser testing using xk6-browser&lt;/a&gt; (k6 Office Hours #51)&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://notes.nicolevanderhoeven.com/Browser-based+testing"&gt;Browser-based testing&lt;/a&gt; (notes)&lt;/li&gt;

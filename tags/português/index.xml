@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Português on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/portugu%C3%AAs/</link><description>Recent content in Português on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Mon, 27 Mar 2023 08:56:48 +0100</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/portugu%C3%AAs/index.xml" rel="self" type="application/rss+xml"/><item><title>Taking Notes for Research with Bianca Pereira</title><link>https://nicolevanderhoeven.com/blog/20230327-taking-notes-for-research/</link><pubDate>Mon, 27 Mar 2023 08:56:48 +0100</pubDate><guid>https://nicolevanderhoeven.com/blog/20230327-taking-notes-for-research/</guid><description>&lt;p&gt;Bianca Pereira joins me to talk about taking notes for academic research as well as general knowledge creation. Bianca is a researcher, a software developer, a feminist by ideal, and an educator by passion, and she comes with a lot of experience in working with PKM (Personal Knowledge Management) and Tools for Thought.&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/vbl1nP4H9Yk?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: Taking Notes for Research with Bianca Pereira (loads YouTube)" href="https://www.youtube.com/watch?v=vbl1nP4H9Yk" data-yt="vbl1nP4H9Yk" data-yt-title="Video: Taking Notes for Research with Bianca Pereira"&gt;
+&lt;img src="https://i.ytimg.com/vi/vbl1nP4H9Yk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: Taking Notes for Research with Bianca Pereira&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;
 &lt;p&gt;Below is the transcript of our conversation.&lt;/p&gt;
-&lt;h2 id="introductions"&gt;Introductions&lt;/h2&gt;
+&lt;h2 id="introductions" data-title="Introductions"&gt;Introductions&lt;/h2&gt;
 &lt;p&gt;NICOLE: Hey, everyone, I&amp;rsquo;m Nicole van der Hoeven, and on this channel, I like to talk about tech, travel and taking notes. My guest today ticks off a few of these boxes. Please welcome Bianca Pereira. (Portuguese) Good afternoon, Bianca, how are you?&lt;/p&gt;
 &lt;p&gt;BIANCA: (Portuguese) Good afternoon, Nicole, I&amp;rsquo;m doing well. (English) Thanks a lot for inviting. I&amp;rsquo;m really excited for our chat today. I really enjoyed chatting with you, and I want to see whoever is here with us today. So if I like to invite, if anyone wants to participate in our chat, maybe can just send us a message down there.&lt;/p&gt;
 &lt;p&gt;NICOLE: Yeah, leave a comment with questions that you want to ask Bianca or me, or both of us. But Bianca, (Portuguese) Could you introduce yourself, in English? (English) I practiced that so I needed to say it.&lt;/p&gt;
@@ -11,7 +15,7 @@
 &lt;p&gt;NICOLE: Rodrigo said, &amp;ldquo;Good Portuguese.&amp;rdquo; (Portuguese) Thank you, Rodrigo. (English) I&amp;rsquo;m trying. I moved to Portugal. But maybe we should explain that connection, why I am randomly speaking to you in Portuguese. You&amp;rsquo;re from Brazil, right?&lt;/p&gt;
 &lt;p&gt;BIANCA: Yes, I&amp;rsquo;m from Brazil, from Rio de Janeiro. And I learned that Nicole, you&amp;rsquo;re speaking Portuguese because you&amp;rsquo;re also living in Portugal, right?&lt;/p&gt;
 &lt;p&gt;NICOLE: Yeah, of course, I have to learn that.&lt;/p&gt;
-&lt;h2 id="research-isnt-just-for-academics"&gt;Research isn&amp;rsquo;t just for academics&lt;/h2&gt;
+&lt;h2 id="research-isnt-just-for-academics" data-title="Research isn’t just for academics"&gt;Research isn&amp;rsquo;t just for academics&lt;/h2&gt;
 &lt;p&gt;NICOLE: I thought it was interesting when we were talking about this stream and I said, &amp;ldquo;I wanted to call it taking notes for academic research.&amp;rdquo; And you said, &amp;ldquo;Oh, well, it&amp;rsquo;s not just academic research.&amp;rdquo; You said that you wanted it to be broader, just research in general and also knowledge creation. Can you talk a bit more about the distinction between the two? &amp;lsquo;Cause when I think research, I automatically jump to academic research.&lt;/p&gt;
 &lt;p&gt;BIANCA: Yes. Yeah, many people, they&amp;rsquo;re like, &amp;ldquo;Oh, okay. Let&amp;rsquo;s write academic research.&amp;rdquo; I&amp;rsquo;m like, &amp;ldquo;No, please, no.&amp;rdquo; Because at least like from my perspective, I think research, it&amp;rsquo;s not just inside of academia. Everyone not only can do research, but many people do research in their jobs. Even like when you are going to create content, for example.&lt;/p&gt;
 &lt;p&gt;So for me, researcher is more than someone who went through a PhD or went through like formal academic research, but they&amp;rsquo;re all people who are using critical thinking for the purpose of creating new knowledge. For example, someone is in a company, the company is facing a problem and they need to solve a problem, which may be very specific to their company. So they need to do some research. They need to use some tools that we use for doing research to solve the problem to come up with innovation to solve something inside of the company.&lt;/p&gt;
@@ -24,7 +28,7 @@
 &lt;p&gt;BIANCA: Yes, yes, yes.&lt;/p&gt;
 &lt;p&gt;NICOLE: I wanna shout out as well, there&amp;rsquo;s some people who are saying they use Obsidian for both academic and non-academic research. So Grisha is agreeing that it doesn&amp;rsquo;t matter if the purpose of the research is for academia. And even William who&amp;rsquo;s a retired academic, agrees with you about research as knowledge creation. And a note about another Brazilian talking about PKM and Obsidian. They&amp;rsquo;re a cybersecurity researcher.&lt;/p&gt;
 &lt;p&gt;BIANCA: Oh, that&amp;rsquo;s really cool.&lt;/p&gt;
-&lt;h2 id="taking-notes-for-topic-research"&gt;Taking notes for topic research&lt;/h2&gt;
+&lt;h2 id="taking-notes-for-topic-research" data-title="Taking notes for topic research"&gt;Taking notes for topic research&lt;/h2&gt;
 &lt;p&gt;NICOLE: There&amp;rsquo;s a question here from Jan.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Could taking notes help in topic research? Using Obsidian to write random notes. And I&amp;rsquo;m interested if I could somehow use it to get some ideas for my thesis engineering field.&lt;/p&gt;
@@ -43,13 +47,13 @@
 &lt;/blockquote&gt;
 &lt;p&gt;BIANCA: No. I still love and in paper, I love it, but there is just no time. So for me everything is like, phone all the time or in the computer is direct and digital because there is just no time. Especially now with small kids, there&amp;rsquo;s just like not an option anymore.&lt;/p&gt;
 &lt;p&gt;NICOLE: I definitely get that it&amp;rsquo;s hard. I always have a real notebook and a fountain pen. But my usage of it has shifted to like journaling and brainstorming and not really like as you say, Bianca, sense making.&lt;/p&gt;
-&lt;h2 id="ai-for-research-and-note-taking"&gt;AI for research and note-taking&lt;/h2&gt;
+&lt;h2 id="ai-for-research-and-note-taking" data-title="AI for research and note-taking"&gt;AI for research and note-taking&lt;/h2&gt;
 &lt;p&gt;NICOLE: Nikhil asks, &amp;ldquo;If applicable, have you come up with a workflow regarding materials? PDFs, videos, etc. to use an Obsidian, ChatGPT or GPT3? I&amp;rsquo;m looking to use it for academic research.&amp;rdquo; Have you looked into that?&lt;/p&gt;
 &lt;p&gt;BIANCA: I use ChatGPT most for copy edit for editing. It&amp;rsquo;s really, really good. I was doing a try, I was okay if I want to do a literature review. A base one like a scoping review, which is like the very first type of, could I use that? I even published it on Twitter sometime ago and ChatGPT has some good things and some very bad things. Sometimes, it&amp;rsquo;s just retrieving information that is random. I know there are people who use for example to summarize the source. If you don&amp;rsquo;t want to read the whole source, you just want to know does it talk about it?&lt;/p&gt;
 &lt;p&gt;Some people use for that. I haven&amp;rsquo;t tried to use for that. I prefer to process my source in a different way. But those are, I think the best, best, best section on the writing process where it&amp;rsquo;s actually like, &amp;ldquo;Okay, I wrote it this way, can you edit a little bit and see if sounds a little bit better?&amp;rdquo; So I think for copy editing and ChatGPT is really good.&lt;/p&gt;
 &lt;p&gt;NICOLE: Yeah, I want to add that I also made a video on AI for PKM. I talk about things like using &lt;a href="https://napkin.one/?via=nicole"&gt;Napkin&lt;/a&gt;. Napkin is something that brings in your highlights from Readwise and auto and in a smart way uses GPT3 to tag those highlights. So since Nikhil was asking about different materials, like PDFs and videos, if &lt;a href="https://readwise.io/nicole"&gt;Readwise&lt;/a&gt; processes those, then Napkin could see those and start to intelligently make links.&lt;/p&gt;
 &lt;p&gt;With Obsidian in particular, since he asked about that, there&amp;rsquo;s text generator and someone from Mastodon, Rick Raftis actually wrote &lt;a href="https://medium.com/@ricraftis/how-to-use-elicit-research-artificial-intelligence-for-better-results-9d12b611eb3d"&gt;this blog post&lt;/a&gt; that I found really interesting and it is about using Elicit and Consensus, which I don&amp;rsquo;t really know much about, but I thought that the blog post was interesting.&lt;/p&gt;
-&lt;h2 id="obsidian-canvas-vs-scrintal"&gt;Obsidian Canvas vs. Scrintal&lt;/h2&gt;
+&lt;h2 id="obsidian-canvas-vs-scrintal" data-title="Obsidian Canvas vs. Scrintal"&gt;Obsidian Canvas vs. Scrintal&lt;/h2&gt;
 &lt;p&gt;NICOLE: And so what else is there? (Reading a comment in Spanish)&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Greetings from Chile. Últimamente he estado utilizando canva para hacer presentaciones para mis clases, de modo que cuando actualizo la nota citada en la presentación, se actualiza de inmediato visual&lt;/p&gt;
@@ -65,7 +69,7 @@
 &lt;p&gt;By the way, Bianca, are you only relying on Scrintal?&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;BIANCA: Yeah, nowadays for idea management, yes. Now, I moved with everything into Scrintal now.&lt;/p&gt;
-&lt;h2 id="how-important-is-visual-thinking-in-pkm"&gt;How important is visual thinking in PKM?&lt;/h2&gt;
+&lt;h2 id="how-important-is-visual-thinking-in-pkm" data-title="How important is visual thinking in PKM?"&gt;How important is visual thinking in PKM?&lt;/h2&gt;
 &lt;p&gt;NICOLE: So let&amp;rsquo;s talk about this a little bit because I was also an early user of Scrintal. I think I talked to the team before it was released and gave my feedback. Ultimately, I decided that it wasn&amp;rsquo;t for me. I actually really liked the visual part of it. I really, really liked it.&lt;/p&gt;
 &lt;p&gt;What I didn&amp;rsquo;t like about it was that it&amp;rsquo;s not plain text markdown files anymore. That view, I mean Canvas is the same. If you use Obsidian Canvas, that&amp;rsquo;s no longer a standard format, which is also why I hesitate to use it because I just really like plain text. But I do love the idea of adding, of bringing in visual thinking into note taking.&lt;/p&gt;
 &lt;p&gt;I think it&amp;rsquo;s very visceral because when we see a note or even like something that looks like a note on the screen, instinctively, we know how to use it because that is a metaphor for an actual piece of paper that we can interact with. What do you think about visual thinking? Do you think that it&amp;rsquo;s always necessary for research or is it just something, another avenue that might be useful?&lt;/p&gt;
@@ -87,7 +91,7 @@
 &lt;p&gt;And then other times it&amp;rsquo;s all purely based on the relationships and I&amp;rsquo;m just visualizing those links in either the graph view or ExcaliBrain.&lt;/p&gt;
 &lt;p&gt;But I think our visual processing as humans is much more advanced than maybe other senses. Like common sense isn&amp;rsquo;t common, right? So it is something that we actively have to practice. And so having these visual shortcuts I think is really helpful.&lt;/p&gt;
 &lt;p&gt;So for me, it&amp;rsquo;s always necessary, but I don&amp;rsquo;t always go to the extreme for everything &amp;lsquo;cause yeah, that would be tedious in that case.&lt;/p&gt;
-&lt;h2 id="note-taking-in-multiple-languages"&gt;Note-taking in multiple languages&lt;/h2&gt;
+&lt;h2 id="note-taking-in-multiple-languages" data-title="Note-taking in multiple languages"&gt;Note-taking in multiple languages&lt;/h2&gt;
 &lt;p&gt;I want to jump into Scrintal because it&amp;rsquo;s been a while since I&amp;rsquo;ve last seen it, but I can&amp;rsquo;t resist this question from Deb Leg who says:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;As someone who also juggles languages, I&amp;rsquo;m curious to know how your knowledge of several languages impacts your thoughts or notes process and which languages you use for research and knowledge creation?&lt;/p&gt;
@@ -108,7 +112,7 @@
 &lt;p&gt;Filipino, Tagalog and English here too.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Hey, (Filipino) compatriot, how are you?&lt;/p&gt;
-&lt;h2 id="demo-of-scrintal"&gt;Demo of Scrintal&lt;/h2&gt;
+&lt;h2 id="demo-of-scrintal" data-title="Demo of Scrintal"&gt;Demo of Scrintal&lt;/h2&gt;
 &lt;p&gt;NICOLE: (English) Let&amp;rsquo;s get into Scrintal, Bianca, if you don&amp;rsquo;t mind showing us what it looks like now. It&amp;rsquo;s been a while. It&amp;rsquo;s been like months, maybe a year since I looked at it. Should I add it?&lt;/p&gt;
 &lt;p&gt;BIANCA: Yeah. Can you add? Can you see my cursor or?&lt;/p&gt;
 &lt;p&gt;NICOLE: Yes, we can.&lt;/p&gt;
@@ -134,7 +138,7 @@
 &lt;p&gt;So I think it would be very good to like, if in let&amp;rsquo;s say five years time maybe, or hopefully before, there will be open standards for those and multiple apps who maybe even work together to try to create those open standards that they all support. So I say, fingers crossed, that will be the future. But yeah, so far, I&amp;rsquo;m not even sure if there is any open store that would cater for this type of use case. So let&amp;rsquo;s see where it will go.&lt;/p&gt;
 &lt;p&gt;NICOLE: I think the closest one would be Mermaid.js. which Obsidian does support, but you have to learn it. And it&amp;rsquo;s also not as flexible as Scrintal is for example. I want to ask about the board and desk concept though. It kind of sounds like their analogous to maybe folders and subfolders or is that completely wrong?&lt;/p&gt;
 &lt;p&gt;BIANCA: Well, first there is no subfolders. You cannot have a board inside of a board, for example, board is a separate thing. And they&amp;rsquo;re not totally, they are similar a folder in the sense of container. Like it can bring things inside of it, let&amp;rsquo;s say. You can put cards inside of a board, but the same card can&amp;rsquo;t exist in multiple boards. So they don&amp;rsquo;t have the limitations of a folder because in a folder, like you put on a folder and that&amp;rsquo;s it. You cannot really put in multiple, you can create shortcuts, but that&amp;rsquo;s another story. But then really like folders, is this folder or in that folder? Whereas boards is really like, okay, you can just put on a board, remove, put it back again, put in five different boards. So the boards are much more flexible in that sense.&lt;/p&gt;
-&lt;h2 id="taking-notes-on-source-material"&gt;Taking notes on source material&lt;/h2&gt;
+&lt;h2 id="taking-notes-on-source-material" data-title="Taking notes on source material"&gt;Taking notes on source material&lt;/h2&gt;
 &lt;p&gt;NICOLE: So there are a few questions about how you would actually use these boards for research. So for starters, someone said if you were taking or making notes from an article, would you make many atomic notes or one main note? And then my question is, would you also like create a single board for that article and have all of your notes on there? Or would you make a board per day? And then a follow up question is from Jan who is asking about the serendipity aspect of it. So what if you just want to be able to explore your notes and discover new ones?&lt;/p&gt;
 &lt;p&gt;BIANCA: Just try to remember everything. I remember this.&lt;/p&gt;
 &lt;p&gt;For the input one, as I said, like I work with idea note, let&amp;rsquo;s say, so each note is one idea. So when you&amp;rsquo;re reading a source, there are tons of ideas in the source that you want to capture and understand. And there are main ideas that spring out. Why are you reading the source? So I have like tons of notes that come out from reading one single source. So I have multiple notes from that. They all link back to the source, but I have multiple notes on that.&lt;/p&gt;
@@ -191,7 +195,7 @@
 &lt;p&gt;NICOLE: Yeah, if you&amp;rsquo;d like to share your screen, you can-&lt;/p&gt;
 &lt;p&gt;BIANCA: Yeah, I&amp;rsquo;ll try.&lt;/p&gt;
 &lt;p&gt;NICOLE: Just go ahead and do that.&lt;/p&gt;
-&lt;h2 id="languages-as-thinking-hats"&gt;Languages as thinking hats&lt;/h2&gt;
+&lt;h2 id="languages-as-thinking-hats" data-title="Languages as thinking hats"&gt;Languages as thinking hats&lt;/h2&gt;
 &lt;p&gt;NICOLE: And Nik was also saying:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Write first, organize later. Sounds like what Nicole did with her daily notes in multiple languages too.&lt;/p&gt;
@@ -207,7 +211,7 @@
 &lt;p&gt;It&amp;rsquo;s actually interesting, the things that I come up with just from putting the same thoughts in two different languages. It&amp;rsquo;s like, why did I use that word in Dutch? But I didn&amp;rsquo;t use a direct translation in English. It&amp;rsquo;s like, okay, that&amp;rsquo;s kind of interesting.&lt;/p&gt;
 &lt;p&gt;BIANCA: Yeah, that&amp;rsquo;s why you see like it&amp;rsquo;s really about the idea itself, not the words. Because when you start to thinking what is the name for this idea? That&amp;rsquo;s where it&amp;rsquo;s like, oh, okay, what am I actually trying to say here? What&amp;rsquo;s the idea that I try to talk about? So I find that fascinating.&lt;/p&gt;
 &lt;p&gt;NICOLE: And also agglutinative languages like German, Dutch or even Esperanto, they just let you freeform, push two ideas together that maybe don&amp;rsquo;t belong. And I love that. We can&amp;rsquo;t just do that in other languages. So it&amp;rsquo;s super useful from that perspective. Just putting a name on a feeling or an idea is so powerful.&lt;/p&gt;
-&lt;h2 id="sparking-serendipity-in-research"&gt;Sparking serendipity in research&lt;/h2&gt;
+&lt;h2 id="sparking-serendipity-in-research" data-title="Sparking serendipity in research"&gt;Sparking serendipity in research&lt;/h2&gt;
 &lt;p&gt;NICOLE: I want to get to the question earlier about serendipity, &amp;lsquo;cause I think that&amp;rsquo;s really important. So we&amp;rsquo;ve talked about how you process something for research, you have a base note for the source, you create idea notes that you pull out in kind of like an atomic note process. And then in the base note are things that are just more free form, but still in your own words, if I understand correctly, or is that like a separate note?&lt;/p&gt;
 &lt;p&gt;BIANCA: I feel I can share now. I managed to share so.&lt;/p&gt;
 &lt;p&gt;NICOLE: Oh, okay, great, yeah.&lt;/p&gt;
@@ -231,7 +235,7 @@
 &lt;p&gt;So I like to use that, but I also like to do chronologically. Like that&amp;rsquo;s why I used daily notes. In every daily note, I have a link that says like, one year ago today, here&amp;rsquo;s the daily note. And then I see what I was looking at or what I created on that day. And sometimes, I find seasonal things, like if I&amp;rsquo;m working on something for Christmas, it&amp;rsquo;s like, hey, this time last year I was working on that too.&lt;/p&gt;
 &lt;p&gt;So that&amp;rsquo;s another way, by date, by topic, random or visualization, which I think Scrintal, I don&amp;rsquo;t know if Scrintal can, I guess it is good at letting you visualize different ideas, but is there a way to visualize all of the ideas? Like in all of the boards? I don&amp;rsquo;t really remember.&lt;/p&gt;
 &lt;p&gt;BIANCA: No. Not yet. I tried, not a very good idea. I tried to put all my notes into on board and not yet. It just like didn&amp;rsquo;t open, everything crashed. It was just like, okay, lowsy, and we stayed there. I hope that the team has some ideas for that so you can actually see everything. But at the moment, there is no such option.&lt;/p&gt;
-&lt;h2 id="how-do-we-find-the-time-to-make-notes"&gt;How do we find the time to make notes?&lt;/h2&gt;
+&lt;h2 id="how-do-we-find-the-time-to-make-notes" data-title="How do we find the time to make notes?"&gt;How do we find the time to make notes?&lt;/h2&gt;
 &lt;p&gt;NICOLE: So we&amp;rsquo;re already over time. So I just wanted to end on one question from random user:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;How is there ever enough time to make notes on everything you&amp;rsquo;re interested in?&lt;/p&gt;

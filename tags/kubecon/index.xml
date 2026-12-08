@@ -7,10 +7,14 @@
 &lt;/blockquote&gt;
 &lt;p&gt;The talk walks through the layers of doubt we worked through while building &lt;a href="https://notes.nicolevanderhoeven.com/Grafana+Assistant"&gt;Grafana Assistant&lt;/a&gt;: doubting the agent itself, then doubting our tests, then the LLM-as-judge, then our own scores — and finally doubting whether the doubt was even justified. Each layer needed a different tool, from a golden dataset run in a fully synthetic observability environment, through online evals on live traffic, to per-conversation OpenTelemetry traces that link every eval score back to the exact LLM and tool calls that produced it.&lt;/p&gt;
 &lt;p&gt;You can find the slides at &lt;a href="https://nicole.to/doubtslides"&gt;nicole.to/doubtslides&lt;/a&gt;, and you can watch the full talk below:&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/uW9Hlp3fT14?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;h2 id="resources"&gt;Resources&lt;/h2&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: The Great Doubt: What Building an AI Agent Taught Us About Trust (KubeCon Japan 2026) (loads YouTube)" href="https://www.youtube.com/watch?v=uW9Hlp3fT14" data-yt="uW9Hlp3fT14" data-yt-title="Video: The Great Doubt: What Building an AI Agent Taught Us About Trust (KubeCon Japan 2026)"&gt;
+&lt;img src="https://i.ytimg.com/vi/uW9Hlp3fT14/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: The Great Doubt: What Building an AI Agent Taught Us About Trust (KubeCon Japan 2026)&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id="resources" data-title="Resources"&gt;Resources&lt;/h2&gt;
 &lt;p&gt;Grafana Assistant (generally available for Grafana OSS, Grafana Cloud, and Grafana Play):&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://grafana.com/docs/grafana-cloud/machine-learning/assistant/"&gt;Docs&lt;/a&gt;&lt;/li&gt;
@@ -32,7 +36,7 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://youtu.be/YPfqchw8LCo"&gt;Video&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="related-reading"&gt;Related reading&lt;/h2&gt;
+&lt;h2 id="related-reading" data-title="Related reading"&gt;Related reading&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;My notes on &lt;a href="https://notes.nicolevanderhoeven.com/Grafana+Assistant"&gt;Grafana Assistant&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;My Context Horizon piece &lt;a href="https://contexthorizon.substack.com/p/unlearnings-from-building-grafana"&gt;&lt;em&gt;Unlearnings from building Grafana Assistant&lt;/em&gt;&lt;/a&gt;&lt;/li&gt;

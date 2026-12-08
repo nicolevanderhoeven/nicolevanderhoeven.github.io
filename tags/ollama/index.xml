@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ollama on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/ollama/</link><description>Recent content in Ollama on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/ollama/index.xml" rel="self" type="application/rss+xml"/><item><title>Quillgrep</title><link>https://nicolevanderhoeven.com/projects/quillgrep/</link><pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate><guid>https://nicolevanderhoeven.com/projects/quillgrep/</guid><description>&lt;p&gt;&lt;strong&gt;Quillgrep&lt;/strong&gt; lets you ask questions about your &lt;a href="https://obsidian.md"&gt;Obsidian&lt;/a&gt; vault in plain language. It builds a search index on your own machine and answers with an open-weight AI model that runs locally, so your notes never leave your computer. Every answer cites the notes it came from.&lt;/p&gt;
 &lt;p&gt;It is an early release (version 0.1): a command-line tool for macOS, Linux, and Windows that needs a local &lt;a href="https://ollama.com"&gt;Ollama&lt;/a&gt; install. A point-and-click app and an Obsidian plugin are on the roadmap.&lt;/p&gt;
-&lt;h2 id="who-its-for"&gt;Who it&amp;rsquo;s for&lt;/h2&gt;
+&lt;h2 id="who-its-for" data-title="Who it’s for"&gt;Who it&amp;rsquo;s for&lt;/h2&gt;
 &lt;p&gt;People who keep a lot of notes and want AI search over them without uploading them to a cloud service.&lt;/p&gt;
-&lt;h2 id="what-it-does"&gt;What it does&lt;/h2&gt;
+&lt;h2 id="what-it-does" data-title="What it does"&gt;What it does&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Answers with citations.&lt;/strong&gt; Ask a question and get an answer that points back to the notes behind it.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Read-only.&lt;/strong&gt; It opens your vault read-only and never changes your notes.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Local by default.&lt;/strong&gt; Indexing, search, and answers all happen on your computer. There is no telemetry, no account, and no cloud service.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;A go-between for bigger models.&lt;/strong&gt; Through an &lt;a href="https://modelcontextprotocol.io"&gt;MCP&lt;/a&gt; server, tools such as Claude can ask Quillgrep a question. Your local model reads the notes, and only a short written summary goes back. You choose which folders are off limits, and every request is written to a local audit log.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="how-its-built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
+&lt;h2 id="how-its-built" data-title="How it’s built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
 &lt;p&gt;A Python command-line tool that indexes your vault, uses local models served by Ollama for search and answers, and exposes an MCP server.&lt;/p&gt;
-&lt;h2 id="links"&gt;Links&lt;/h2&gt;
+&lt;h2 id="links" data-title="Links"&gt;Links&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/nicolevanderhoeven/quillgrep"&gt;Source code and README on GitHub&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>

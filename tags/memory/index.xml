@@ -5,7 +5,7 @@
 &lt;p&gt;Then came the push for real persistence. RAG pipelines, vector databases, memory files, agent frameworks that write notes to themselves. Now our agents can remember that we prefer the Oxford comma, that we just started a new project at work, that our D&amp;amp;D character is named Zuhri. This felt like the solution. More memory = better agent.&lt;/p&gt;
 &lt;p&gt;That mostly works— until it doesn&amp;rsquo;t.&lt;/p&gt;
 &lt;p&gt;As it turns out, the problem with AI memory isn&amp;rsquo;t that agents forget too much. It&amp;rsquo;s that &lt;strong&gt;they forget too little&lt;/strong&gt;.&lt;/p&gt;
-&lt;h2 id="why-remembering-is-hard"&gt;Why remembering is hard&lt;/h2&gt;
+&lt;h2 id="why-remembering-is-hard" data-title="Why remembering is hard"&gt;Why remembering is hard&lt;/h2&gt;
 &lt;p&gt;It turns out that having a persistent memory, even for an agent like OpenClaw that has that as one of its defining features, doesn&amp;rsquo;t solve all the memory problems.&lt;/p&gt;
 &lt;p&gt;I happen to have an OpenClaw agent that named itself Iris.&lt;/p&gt;
 &lt;p&gt;Iris does a lot of things for me, including parsing my meeting notes to identify next actions, curating my tasks and projects, and generating a daily briefing. She also creates a summary of the day&amp;rsquo;s work based on my meetings, conversations, and notes. One day she was giving me the daily summary, and here&amp;rsquo;s that conversation:&lt;/p&gt;
@@ -19,15 +19,13 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 &lt;p&gt;The problem isn&amp;rsquo;t that Iris forgot. It&amp;rsquo;s that she remembered the wrong thing&amp;hellip; and didn&amp;rsquo;t know how to forget it.&lt;/p&gt;
 &lt;p&gt;Imagine this at scale: not one wrong fact, but dozens, quietly shaping every summary, every recommendation, every task Iris surfaces for me. The signal-to-noise ratio degrades until it doesn&amp;rsquo;t matter if Iris remembers mostly accurate memories— I won&amp;rsquo;t trust it.&lt;/p&gt;
 &lt;p&gt;So how do you build a memory system that knows what to keep? Researchers have been working on this longer than you might think.&lt;/p&gt;
-&lt;h2 id="meet-the-residents-of-smallville"&gt;Meet the residents of Smallville&lt;/h2&gt;
+&lt;h2 id="meet-the-residents-of-smallville" data-title="Meet the residents of Smallville"&gt;Meet the residents of Smallville&lt;/h2&gt;
 &lt;p&gt;Stanford researchers Park et al. &lt;a href="https://arxiv.org/abs/2304.03442"&gt;released a charming study in 2023&lt;/a&gt; called &lt;em&gt;Generative Agents: Interactive Simulacra of Human Behavior&lt;/em&gt; in which they talk about how they created a simulated environment called Smallville, populated it with 25 generative agents, and then watched.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20260507-smallville.png" alt="Smallville, a simulated environment populated with 25 generative agents" loading="lazy" decoding="async"&gt;
+&lt;p&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20260507-smallville.png" alt="Smallville, a simulated environment populated with 25 generative agents" width="1600" height="860" loading="lazy" decoding="async"&gt;
 &lt;em&gt;Source: Park et al. (2023)&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;The study was an attempt to simulate emergent social behavior, but the key insight I took from it isn&amp;rsquo;t the sim itself— it&amp;rsquo;s what they had to do to the inhabitants of Smallville to enable the rich social interactions they wanted to observe.&lt;/p&gt;
 &lt;p&gt;The researchers had to give the inhabitants a way to remember.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20260507-smallville-memory-architecture.png" alt="The memory architecture of Smallville’s generative agents — observation, retrieval, action, and reflection" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;Above is a diagram of the memory architecture of every generative agent.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20260507-smallville-memory-architecture.png" alt="The memory architecture of Smallville’s generative agents — observation, retrieval, action, and reflection" width="1600" height="584" loading="lazy" decoding="async"&gt;&lt;/figure&gt;&lt;p&gt;Above is a diagram of the memory architecture of every generative agent.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;em&gt;Observation:&lt;/em&gt; The agent perceives new information. The new information is saved into the &lt;em&gt;memory stream&lt;/em&gt;, a database that serves as the record of everything an agent has experienced.&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Retrieval:&lt;/em&gt; When the agent is looking for information, a retrieval function takes that information from the memory stream and passes it onto the agent.&lt;/li&gt;
@@ -44,7 +42,7 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 &lt;p&gt;The researchers also introduced a second type of memory: reflection. Reflections were generated when a threshold of important scores was reached per day, which typically happened 2-3 times a day.&lt;/p&gt;
 &lt;p&gt;Crucially, reflection is a &lt;em&gt;compression&lt;/em&gt; step — the agent doesn&amp;rsquo;t just accumulate observations, it periodically steps back and asks &amp;ldquo;what do these observations actually mean?&amp;rdquo; That reflection pass is where low-signal memories get subordinated to higher-order patterns. That&amp;rsquo;s the first instance of intelligent forgetting.&lt;/p&gt;
 &lt;p&gt;The Smallville paper was published in 2023. Three years later, the same insight shipped in a lobster.&lt;/p&gt;
-&lt;h2 id="dreaming-of-electric-lobsters"&gt;Dreaming of electric lobsters&lt;/h2&gt;
+&lt;h2 id="dreaming-of-electric-lobsters" data-title="Dreaming of electric lobsters"&gt;Dreaming of electric lobsters&lt;/h2&gt;
 &lt;p&gt;Every system that has solved the memory problem has solved it the same way: not by storing more, but by knowing what to throw away.&lt;/p&gt;
 &lt;p&gt;Your brain does it while you sleep by consolidating important experiences into long-term memory, letting the rest dissolve. Some programming languages do it with garbage collection, periodically scanning for unused objects and reclaiming that space. Databases do it with compaction: Loki, Cassandra, and other LSM-tree-inspired systems periodically merge and discard obsolete data so reads stay fast.&lt;/p&gt;
 &lt;p&gt;In all cases, the architecture of good memory is really the architecture of intelligent forgetting. OpenClaw&amp;rsquo;s dreaming feature is the same insight applied to agents.&lt;/p&gt;
@@ -58,6 +56,7 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 &lt;li&gt;&lt;em&gt;Deep phase:&lt;/em&gt; Ranks the candidates by several factors and promotes those that exceed a threshold score to long-term memory in &lt;code&gt;MEMORY.md&lt;/code&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Just like in the Smallville simulation, OpenClaw ranks information by several categories. Here&amp;rsquo;s the table of signals and weights from the &lt;a href="https://docs.openclaw.ai/concepts/dreaming#deep-ranking-signals"&gt;OpenClaw docs&lt;/a&gt; at the time of writing:&lt;/p&gt;
+&lt;div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"&gt;
 &lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -99,6 +98,7 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
+&lt;/div&gt;
 &lt;p&gt;Only candidates that have high scores according to these signals graduate to be part of &lt;code&gt;MEMORY.md&lt;/code&gt;.&lt;/p&gt;
 &lt;h3 id="how-dreaming-helps-with-forgetting"&gt;How dreaming helps with forgetting&lt;/h3&gt;
 &lt;p&gt;The new dreaming architecture doesn&amp;rsquo;t ever &lt;em&gt;delete&lt;/em&gt; things, technically. The forgetting is more passive. However, it&amp;rsquo;s still an improvement in a few ways:&lt;/p&gt;
@@ -112,7 +112,8 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 &lt;h3 id="transparency"&gt;Transparency&lt;/h3&gt;
 &lt;p&gt;Dreaming also adds a layer of transparency. Aside from the session corpus and staging files, it also produces some output about its decisions. All three dreaming stages create files per day that live in &lt;code&gt;.openclaw/workspace/memory/dreaming/{phase}/YYYY-MM-DD.md&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Here&amp;rsquo;s an example of an entry in the &lt;code&gt;light&lt;/code&gt; directory:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;# Light Sleep
+&lt;figure class="code" data-lang="text"&gt;
+&lt;figcaption class="code-head" data-pagefind-ignore&gt;&lt;span class="code-lang"&gt;text&lt;/span&gt;&lt;button class="copy" type="button" hidden&gt;Copy&lt;span class="vh"&gt; text code&lt;/span&gt;&lt;/button&gt;&lt;/figcaption&gt;&lt;pre tabindex="0"&gt;&lt;code&gt;# Light Sleep
 - Candidate: &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; blog post (Context Horizon): `Dont Call It Eval - Blog Post Outline.md` — full outline with 7 open questions; `Dont Call It Eval - Draft.md` — 2,550-word draft, 6 sections; `Dont Call It Eval - Opening Research.md` — Tier 1/2/3 shortlist of popular AI eval po
 - confidence: 0.62
 - evidence: memory/2026-04-19.md:13-15
@@ -122,10 +123,11 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 - confidence: 0.62
 - evidence: memory/2026-04-19.md:17-17
 - recalls: 0
-- status: staged
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;This entry identified a blog draft I was working on.&lt;/p&gt;
+- status: staged&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;This entry identified a blog draft I was working on.&lt;/p&gt;
 &lt;p&gt;REM sleep goes through these candidates and highlights when it spots themes:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;# REM Sleep
+&lt;figure class="code" data-lang="text"&gt;
+&lt;figcaption class="code-head" data-pagefind-ignore&gt;&lt;span class="code-lang"&gt;text&lt;/span&gt;&lt;button class="copy" type="button" hidden&gt;Copy&lt;span class="vh"&gt; text code&lt;/span&gt;&lt;/button&gt;&lt;/figcaption&gt;&lt;pre tabindex="0"&gt;&lt;code&gt;# REM Sleep
 ### Reflections
 - Theme: `assistant` kept surfacing across 532 memories.
 - confidence: 1.00
@@ -134,23 +136,25 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 ### Possible Lasting Truths
 - &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; blog post (Context Horizon): **Datadog Bits AI eval platform** (Apr 7, 2026) — &amp;#34;Bring the noise&amp;#34; = noise injection = production-like envs from 90s QA. SECTION HEADERS are gold (&amp;#34;When one improvement caused subtle regressions&amp;#34;, &amp;#34;Why tool-level testing and live [confidence=0.58 evidence=memory/2026-04-19.md:30-33]
 - &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; blog post (Context Horizon): **Thesis (locked):** &amp;#34;AI eval community has rediscovered software testing and given it a new name. The testing world has been busy since.&amp;#34; [confidence=0.58 evidence=memory/2026-04-19.md:17-17]
-- &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; blog post (Context Horizon): **Title:** &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; (Nicole&amp;#39;s original; I picked it over &amp;#34;Congratulations, you&amp;#39;ve invented testing&amp;#34;) [confidence=0.58 evidence=memory/2026-04-19.md:27-27]
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;In this case, REM sleep correctly identified that I&amp;rsquo;m currently working on the &lt;a href="https://grafana.com/docs/grafana-cloud/machine-learning/assistant/"&gt;Assistant&lt;/a&gt; feature at work (which had already been promoted to long-term memory) and the blog post that the light sleep phase had identified.&lt;/p&gt;
+- &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; blog post (Context Horizon): **Title:** &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; (Nicole&amp;#39;s original; I picked it over &amp;#34;Congratulations, you&amp;#39;ve invented testing&amp;#34;) [confidence=0.58 evidence=memory/2026-04-19.md:27-27]&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;In this case, REM sleep correctly identified that I&amp;rsquo;m currently working on the &lt;a href="https://grafana.com/docs/grafana-cloud/machine-learning/assistant/"&gt;Assistant&lt;/a&gt; feature at work (which had already been promoted to long-term memory) and the blog post that the light sleep phase had identified.&lt;/p&gt;
 &lt;p&gt;Here&amp;rsquo;s the same day&amp;rsquo;s deep sleep file:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;# Deep Sleep
+&lt;figure class="code" data-lang="text"&gt;
+&lt;figcaption class="code-head" data-pagefind-ignore&gt;&lt;span class="code-lang"&gt;text&lt;/span&gt;&lt;button class="copy" type="button" hidden&gt;Copy&lt;span class="vh"&gt; text code&lt;/span&gt;&lt;/button&gt;&lt;/figcaption&gt;&lt;pre tabindex="0"&gt;&lt;code&gt;# Deep Sleep
 - Ranked 10 candidate(s) for durable promotion.
-- Promoted 3 candidate(s) into MEMORY.md.
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;And here&amp;rsquo;s the addition to &lt;code&gt;MEMORY.md&lt;/code&gt; for the same day:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;## Promoted From Short-Term Memory (2026-04-26)
+- Promoted 3 candidate(s) into MEMORY.md.&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;And here&amp;rsquo;s the addition to &lt;code&gt;MEMORY.md&lt;/code&gt; for the same day:&lt;/p&gt;
+&lt;figure class="code" data-lang="text"&gt;
+&lt;figcaption class="code-head" data-pagefind-ignore&gt;&lt;span class="code-lang"&gt;text&lt;/span&gt;&lt;button class="copy" type="button" hidden&gt;Copy&lt;span class="vh"&gt; text code&lt;/span&gt;&lt;/button&gt;&lt;/figcaption&gt;&lt;pre tabindex="0"&gt;&lt;code&gt;## Promoted From Short-Term Memory (2026-04-26)
 &amp;lt;!-- openclaw-memory-promotion:memory:memory/2026-04-19.md:17:17 --&amp;gt;
 - **Thesis (locked):** &amp;#34;AI eval community has rediscovered software testing and given it a new name. The testing world has been busy since.&amp;#34; [score=0.926 recalls=0 avg=0.620 source=memory/2026-04-19.md:17-17]
 &amp;lt;!-- openclaw-memory-promotion:memory:memory/2026-04-19.md:27:27 --&amp;gt;
 - **Title:** &amp;#34;Don&amp;#39;t Call It Eval&amp;#34; (Nicole&amp;#39;s original; I picked it over &amp;#34;Congratulations, you&amp;#39;ve invented testing&amp;#34;) [score=0.926 recalls=0 avg=0.620 source=memory/2026-04-19.md:27-27]
 &amp;lt;!-- openclaw-memory-promotion:memory:memory/2026-04-19.md:12:12 --&amp;gt;
-- Three files in openclaw-output: [score=0.894 recalls=0 avg=0.620 source=memory/2026-04-19.md:12-12]
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;There&amp;rsquo;s also an entry in &lt;code&gt;DREAMS.md&lt;/code&gt; for the entire sequence, which is more dreamlike and human-readable. The per-day Deep Sleep file is the structured internal audit trail; &lt;code&gt;DREAMS.md&lt;/code&gt; is the rolling, more narrative log for humans.&lt;/p&gt;
+- Three files in openclaw-output: [score=0.894 recalls=0 avg=0.620 source=memory/2026-04-19.md:12-12]&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;There&amp;rsquo;s also an entry in &lt;code&gt;DREAMS.md&lt;/code&gt; for the entire sequence, which is more dreamlike and human-readable. The per-day Deep Sleep file is the structured internal audit trail; &lt;code&gt;DREAMS.md&lt;/code&gt; is the rolling, more narrative log for humans.&lt;/p&gt;
 &lt;p&gt;This level of transparency and reflection is a welcome change when you compare it to what I had before, which was nothing. Iris had to manually decide on the spot what had to be written where, and those decisions were not logged anywhere.&lt;/p&gt;
-&lt;h2 id="the-tonsil-dilemma"&gt;The tonsil dilemma&lt;/h2&gt;
+&lt;h2 id="the-tonsil-dilemma" data-title="The tonsil dilemma"&gt;The tonsil dilemma&lt;/h2&gt;
 &lt;p&gt;So dreaming could have prevented the tonsil hallucination, right? Well&amp;hellip; no.&lt;/p&gt;
 &lt;p&gt;In this case, the idea of my supposed tonsil pain had come from an external source: my meeting recordings. Iris had faithfully manually added that to the daily note for the day, then decided to call on it a few days later, unprompted, in conversation with me.&lt;/p&gt;
 &lt;p&gt;With dreaming, Iris still could have made those decisions. But in fact, even if she hadn&amp;rsquo;t, dreaming could have made it &lt;em&gt;worse&lt;/em&gt;:&lt;/p&gt;
@@ -163,15 +167,19 @@ Me: I have no idea where you got that. I have never had issues with my tonsil.&l
 &lt;p&gt;Even dreaming doesn&amp;rsquo;t solve everything. Dreaming adds a mechanism for forgetting. It doesn&amp;rsquo;t prevent OpenClaw from remembering the wrong things in the first place.&lt;/p&gt;
 &lt;h3 id="the-residual-layer"&gt;The residual layer&lt;/h3&gt;
 &lt;p&gt;Every memory architecture we&amp;rsquo;ve looked at — biological sleep consolidation, garbage collection, LSM compaction, Smallville&amp;rsquo;s reflection pass, OpenClaw&amp;rsquo;s dreaming — has the same shape: automated compression plus a residual human layer. Your brain has you. GC has the programmer. Iris&amp;rsquo;s dreaming has me. The human in the loop isn&amp;rsquo;t a bug in the design; it&amp;rsquo;s load-bearing.&lt;/p&gt;
-&lt;h2 id="whats-worth-keeping"&gt;What&amp;rsquo;s worth keeping&lt;/h2&gt;
+&lt;h2 id="whats-worth-keeping" data-title="What’s worth keeping"&gt;What&amp;rsquo;s worth keeping&lt;/h2&gt;
 &lt;p&gt;Dreaming is a genuine step forward for OpenClaw&amp;rsquo;s memory architecture. The mechanism of passive forgetting isn&amp;rsquo;t perfect, but the automated promotion systems do add a necessary layer of periodic reflection.&lt;/p&gt;
 &lt;p&gt;But there are limitations. Dreaming can&amp;rsquo;t yet distinguish between a memory worth keeping and a hallucinated tonsil. It can only measure how often something gets recalled. The next frontier is &lt;em&gt;active forgetting&lt;/em&gt;: automated demotion from &lt;code&gt;MEMORY.md&lt;/code&gt;, weighted by signals like source provenance and trust. The provenance side of that work landed in &lt;a href="https://github.com/openclaw/openclaw/releases/tag/v2026.4.29-beta.2"&gt;v2026.4.29-beta.2&lt;/a&gt; — memory now exposes evidence-kind drilldown and privacy/provenance reports, so you can at least &lt;em&gt;see&lt;/em&gt; where a memory came from. But the demotion half — automatically down-ranking memories based on a low-trust source like an audio transcript — still hasn&amp;rsquo;t been built.&lt;/p&gt;
 &lt;p&gt;What remains, for now, is the human layer. The transparency of the dreaming process becomes a checkpoint for the human in the loop by surfacing promotion decisions. I still read the summaries. I still catch the errors. I still decide what goes into long-term memory and what gets quietly corrected. That&amp;rsquo;s not a gap in the system — it&amp;rsquo;s probably the right design. The most important memories should require a human to notice them twice.&lt;/p&gt;
 &lt;p&gt;Good memory systems are defined by what they &lt;em&gt;don&amp;rsquo;t&lt;/em&gt; keep as much as by what they &lt;em&gt;do&lt;/em&gt; keep.&lt;/p&gt;</description></item><item><title>Learning new things in Obsidian: in defense of remembering</title><link>https://nicolevanderhoeven.com/blog/20240119-learning-new-things-in-obsidian-in-defense-of-remembering/</link><pubDate>Fri, 19 Jan 2024 12:01:34 +0100</pubDate><guid>https://nicolevanderhoeven.com/blog/20240119-learning-new-things-in-obsidian-in-defense-of-remembering/</guid><description>&lt;p&gt;Here&amp;rsquo;s how I&amp;rsquo;m learning things in Obsidian in 2024, and the tools I use in my information processing pipeline to read, listen, and watch content and turn that into ideas and output. I also talk about why it&amp;rsquo;s important to remember what you&amp;rsquo;ve consumed, and the value of writing stuff down to help you do so.&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/ZJop14hgf40?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;h2 id="links"&gt;Links&lt;/h2&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: Learning new things in Obsidian: in defense of remembering (loads YouTube)" href="https://www.youtube.com/watch?v=ZJop14hgf40" data-yt="ZJop14hgf40" data-yt-title="Video: Learning new things in Obsidian: in defense of remembering"&gt;
+&lt;img src="https://i.ytimg.com/vi/ZJop14hgf40/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: Learning new things in Obsidian: in defense of remembering&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id="links" data-title="Links"&gt;Links&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;The Imperfectionist - &lt;a href="https://ckarchive.com/b/68ueh8hk25687hkq88gqmtzope0kk"&gt;How to forget what you read&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Sign up for &lt;a href="https://www.oliverburkeman.com/the-imperfectionist"&gt;The Imperfectionist newsletter&lt;/a&gt; (recommended!)&lt;/li&gt;

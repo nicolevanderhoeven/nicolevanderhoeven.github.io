@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ttrpg on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/ttrpg/</link><description>Recent content in Ttrpg on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/ttrpg/index.xml" rel="self" type="application/rss+xml"/><item><title>Analecta</title><link>https://nicolevanderhoeven.com/projects/analecta/</link><pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate><guid>https://nicolevanderhoeven.com/projects/analecta/</guid><description>&lt;p&gt;&lt;strong&gt;Analecta&lt;/strong&gt; is a Discord bot for a Pathfinder 2e gaming group. It answers rules questions with a link to the source on &lt;a href="https://2e.aonprd.com"&gt;Archives of Nethys&lt;/a&gt;, and answers questions about the group&amp;rsquo;s campaign from an exported folder of Markdown notes. It is not published, endorsed, or specifically approved by Paizo.&lt;/p&gt;
-&lt;h2 id="who-its-for"&gt;Who it&amp;rsquo;s for&lt;/h2&gt;
+&lt;h2 id="who-its-for" data-title="Who it’s for"&gt;Who it&amp;rsquo;s for&lt;/h2&gt;
 &lt;p&gt;Anyone who runs or plays in a Pathfinder 2e game and keeps campaign notes in Markdown (for example, in &lt;a href="https://obsidian.md"&gt;Obsidian&lt;/a&gt;). The repository includes a set-up-from-scratch guide for running your own copy.&lt;/p&gt;
-&lt;h2 id="what-it-does"&gt;What it does&lt;/h2&gt;
+&lt;h2 id="what-it-does" data-title="What it does"&gt;What it does&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Rules answers with sources.&lt;/strong&gt; It looks rules up live on Archives of Nethys and links to the exact page.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Campaign questions from your notes.&lt;/strong&gt; It searches and reads the exported notes, and can follow links between notes to answer questions about people and relationships.&lt;/li&gt;
@@ -9,15 +9,23 @@
 &lt;li&gt;&lt;strong&gt;Corrections from the group.&lt;/strong&gt; Players can correct an answer, and later answers take the correction into account.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Control over what it can see.&lt;/strong&gt; What the bot knows is decided by what the export script writes, so hidden notes and secret sections never reach it.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="how-its-built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
+&lt;h2 id="how-its-built" data-title="How it’s built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
 &lt;p&gt;It is a Python bot that runs as a service on a small server. Campaign notes are exported from a local folder and synced to the server, and an OpenAI model writes the answers. The model sits behind a small provider interface, so it can be swapped.&lt;/p&gt;
-&lt;h2 id="links"&gt;Links&lt;/h2&gt;
+&lt;h2 id="links" data-title="Links"&gt;Links&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/nicolevanderhoeven/analecta"&gt;Source code on GitHub&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Creating Characters in TTRPGs (Beyond the Character Sheet #01)</title><link>https://nicolevanderhoeven.com/blog/20231105-bcs01-creating-characters-in-ttrpgs/</link><pubDate>Sun, 05 Nov 2023 13:33:17 +0100</pubDate><guid>https://nicolevanderhoeven.com/blog/20231105-bcs01-creating-characters-in-ttrpgs/</guid><description>&lt;p&gt;In this first episode of Beyond the Character Sheet, &lt;a href="https://leahferguson.com"&gt;Leah Ferguson&lt;/a&gt; and I talk about creating characters in TTRPGs: how to create a character you love, how it works in different systems, and the interplay between player personality and character personality.&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/ZJZA01rgaxs?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;</description></item><item><title>The dev behind the Obsidian TTRPG plugins - Jeremy Valentine</title><link>https://nicolevanderhoeven.com/blog/20220409-jeremy-valentine-and-his-obsidian-plugins/</link><pubDate>Sat, 09 Apr 2022 19:00:57 +0200</pubDate><guid>https://nicolevanderhoeven.com/blog/20220409-jeremy-valentine-and-his-obsidian-plugins/</guid><description>&lt;p&gt;Jeremy Valentine is the developer behind 13 Obsidian plugins, including 5e statblocks, Admonition, Dice Roller, Fantasy Calendar, Initiative Tracker, Leaflet, and more, and he joins me today to talk about all things Obsidian, plugin development, and maybe even what he&amp;rsquo;s working on next&amp;hellip;&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/2Jm5lZWy-0Y?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;</description></item></channel></rss>
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: Creating Characters in TTRPGs (Beyond the Character Sheet #01) (loads YouTube)" href="https://www.youtube.com/watch?v=ZJZA01rgaxs" data-yt="ZJZA01rgaxs" data-yt-title="Video: Creating Characters in TTRPGs (Beyond the Character Sheet #01)"&gt;
+&lt;img src="https://i.ytimg.com/vi/ZJZA01rgaxs/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: Creating Characters in TTRPGs (Beyond the Character Sheet #01)&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;</description></item><item><title>The dev behind the Obsidian TTRPG plugins - Jeremy Valentine</title><link>https://nicolevanderhoeven.com/blog/20220409-jeremy-valentine-and-his-obsidian-plugins/</link><pubDate>Sat, 09 Apr 2022 19:00:57 +0200</pubDate><guid>https://nicolevanderhoeven.com/blog/20220409-jeremy-valentine-and-his-obsidian-plugins/</guid><description>&lt;p&gt;Jeremy Valentine is the developer behind 13 Obsidian plugins, including 5e statblocks, Admonition, Dice Roller, Fantasy Calendar, Initiative Tracker, Leaflet, and more, and he joins me today to talk about all things Obsidian, plugin development, and maybe even what he&amp;rsquo;s working on next&amp;hellip;&lt;/p&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: The dev behind the Obsidian TTRPG plugins - Jeremy Valentine (loads YouTube)" href="https://www.youtube.com/watch?v=2Jm5lZWy-0Y" data-yt="2Jm5lZWy-0Y" data-yt-title="Video: The dev behind the Obsidian TTRPG plugins - Jeremy Valentine"&gt;
+&lt;img src="https://i.ytimg.com/vi/2Jm5lZWy-0Y/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: The dev behind the Obsidian TTRPG plugins - Jeremy Valentine&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;</description></item></channel></rss>

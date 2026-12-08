@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Semantic Conventions on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/semantic-conventions/</link><description>Recent content in Semantic Conventions on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Mon, 22 Jun 2026 16:00:00 +0100</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/semantic-conventions/index.xml" rel="self" type="application/rss+xml"/><item><title>OpenTelemetry's Graduation: What It Took (Grafana ❤️🔥 OpenTelemetry Community Call #8)</title><link>https://nicolevanderhoeven.com/blog/20260622-gocc08-opentelemetry-graduation/</link><pubDate>Mon, 22 Jun 2026 16:00:00 +0100</pubDate><guid>https://nicolevanderhoeven.com/blog/20260622-gocc08-opentelemetry-graduation/</guid><description>&lt;p&gt;OpenTelemetry graduated from the CNCF — so for this community call I gathered a panel of people who were in the room for it to talk about what graduation actually &lt;em&gt;means&lt;/em&gt;, what it took to get there, and where the project goes next. We covered the roughly two-year road to graduation, why semantic conventions are so genuinely hard, the state of the signals (traces, metrics, logs — and the newer profiles), AI&amp;rsquo;s double-edged impact on the project, and the most practical ways for new contributors to get involved.&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/P9CfVEGwcgo?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;h2 id="what-we-covered"&gt;What we covered&lt;/h2&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: OpenTelemetry&amp;#39;s Graduation: What It Took (Grafana ❤️🔥 OpenTelemetry Community Call #8) (loads YouTube)" href="https://www.youtube.com/watch?v=P9CfVEGwcgo" data-yt="P9CfVEGwcgo" data-yt-title="Video: OpenTelemetry&amp;#39;s Graduation: What It Took (Grafana ❤️🔥 OpenTelemetry Community Call #8)"&gt;
+&lt;img src="https://i.ytimg.com/vi/P9CfVEGwcgo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: OpenTelemetry&amp;#39;s Graduation: What It Took (Grafana ❤️🔥 OpenTelemetry Community Call #8)&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;
+&lt;h2 id="what-we-covered" data-title="What we covered"&gt;What we covered&lt;/h2&gt;
 &lt;h3 id="-what-graduation-actually-took"&gt;🎓 What graduation actually took&lt;/h3&gt;
 &lt;p&gt;Graduation from the CNCF took about two years, with OTel evaluated on traces, metrics, and logs across the major server-side languages. Profiling, mobile, and other newer signals were explicitly out of scope for the graduation criteria. One of the most concrete pieces of CNCF feedback: stop camping on &lt;code&gt;0.x&lt;/code&gt; versions for components that are actually production-ready. The fix is to mark maintained, stable packages as &lt;code&gt;1.0&lt;/code&gt; (reserving &lt;code&gt;2.0&lt;/code&gt; for future breaking changes) — which unblocks the enterprises that simply aren&amp;rsquo;t allowed to ship anything still labeled &amp;ldquo;beta.&amp;rdquo;&lt;/p&gt;
 &lt;h3 id="-documentation-thats-actually-findable"&gt;📚 Documentation that&amp;rsquo;s actually findable&lt;/h3&gt;
@@ -24,7 +28,7 @@
 &lt;li&gt;&lt;strong&gt;Localization&lt;/strong&gt; is one of the easiest entry points; around ten language teams are active and docs translation is always welcome.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;We also went around the panel on how everyone &lt;em&gt;got&lt;/em&gt; started — from debugging giant distributed systems, to a beginner-questions live stream, to Elastic Common Schema work, to copy-editing PRs as a former librarian. The throughline: pick a small, real thing, do it well, and document your learning journey as you go.&lt;/p&gt;
-&lt;h2 id="resources"&gt;Resources&lt;/h2&gt;
+&lt;h2 id="resources" data-title="Resources"&gt;Resources&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://opentelemetry.io/docs/"&gt;OpenTelemetry documentation&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://github.com/open-telemetry/community"&gt;OpenTelemetry community &amp;amp; SIGs&lt;/a&gt;&lt;/li&gt;

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Web-App on Nicole van der Hoeven</title><link>https://nicolevanderhoeven.com/tags/web-app/</link><description>Recent content in Web-App on Nicole van der Hoeven</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>Nicole van der Hoeven</copyright><lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nicolevanderhoeven.com/tags/web-app/index.xml" rel="self" type="application/rss+xml"/><item><title>Shumichi</title><link>https://nicolevanderhoeven.com/projects/shumichi/</link><pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate><guid>https://nicolevanderhoeven.com/projects/shumichi/</guid><description>&lt;p&gt;&lt;strong&gt;Shumichi&lt;/strong&gt; (朱道, &amp;ldquo;the vermilion road&amp;rdquo;) is a shared trip planner and travel logbook in the style of a &lt;em&gt;goshuincho&lt;/em&gt;, the stamp book that pilgrims carry from temple to temple. &lt;em&gt;Shu&lt;/em&gt; is vermilion, the colour of the seals in those books, and &lt;em&gt;michi&lt;/em&gt; is a road.&lt;/p&gt;
-&lt;h2 id="who-its-for"&gt;Who it&amp;rsquo;s for&lt;/h2&gt;
+&lt;h2 id="who-its-for" data-title="Who it’s for"&gt;Who it&amp;rsquo;s for&lt;/h2&gt;
 &lt;p&gt;It is a personal project, used by a small private group to plan trips together. You can try it at &lt;a href="https://shumichi.com"&gt;shumichi.com&lt;/a&gt;, where you sign in with an email link, and only people invited to a trip can get in. The source code is not public yet.&lt;/p&gt;
-&lt;h2 id="what-it-does"&gt;What it does&lt;/h2&gt;
+&lt;h2 id="what-it-does" data-title="What it does"&gt;What it does&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;One shared plan.&lt;/strong&gt; Everyone on a trip sees the same plan and edits it together.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;A stamp book.&lt;/strong&gt; Each place visited becomes a stamp in the book. Stamps are faint while planned and turn vivid once the day has happened, so after the trip the book is a keepsake.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Day-by-day itinerary, ideas, and costs.&lt;/strong&gt; Plans are organised by day, with a place for ideas and a running view of what things cost.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;An AI assistant.&lt;/strong&gt; Built on Claude, it answers questions about the plan and drafts suggestions that people review before anything changes.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="how-its-built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
+&lt;h2 id="how-its-built" data-title="How it’s built"&gt;How it&amp;rsquo;s built&lt;/h2&gt;
 &lt;p&gt;A web app with a database behind it, built to work well on a phone as well as a laptop.&lt;/p&gt;</description></item></channel></rss>

@@ -10,14 +10,16 @@
 &lt;/ul&gt;
 &lt;p&gt;Seamless access to other apps in the Google ecosystem, such as Search and Maps&lt;/p&gt;
 &lt;p&gt;We think that adding support for GCP instances opens up a lot of opportunities for flooders wanting to take advantage of these benefits.&lt;/p&gt;
-&lt;h2 id="using-flood-with-google-cloud"&gt;Using Flood with Google Cloud&lt;/h2&gt;
+&lt;h2 id="using-flood-with-google-cloud" data-title="Using Flood with Google Cloud"&gt;Using Flood with Google Cloud&lt;/h2&gt;
 &lt;p&gt;You&amp;rsquo;ll notice a new Google Cloud section in &lt;a href="https://app.flood.io/account/integrations"&gt;the Integrations page&lt;/a&gt; while you&amp;rsquo;re logged into Flood:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20200528-01.png" alt="" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;You&amp;rsquo;ll need to add your GCP service account key to allow Flood to access your account on your behalf. Once you&amp;rsquo;ve done this, you&amp;rsquo;ll be able to start grids and floods right from the Flood interface you&amp;rsquo;re already using.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20200528-01.png" alt="" width="750" height="323" loading="lazy" decoding="async"&gt;&lt;/figure&gt;&lt;p&gt;You&amp;rsquo;ll need to add your GCP service account key to allow Flood to access your account on your behalf. Once you&amp;rsquo;ve done this, you&amp;rsquo;ll be able to start grids and floods right from the Flood interface you&amp;rsquo;re already using.&lt;/p&gt;
 &lt;p&gt;For more details on how to set up Flood to use your GCP account, check out &lt;a href="https://guides.flood.io/infrastructure/host-your-own-infrastructure/using-your-own-google-cloud-account"&gt;our documentation&lt;/a&gt; or follow along with the video below:&lt;/p&gt;
-&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
-&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/oYTo0jwRfMo?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
-&lt;/div&gt;
+&lt;figure class="yt" data-pagefind-ignore&gt;
+&lt;a class="yt-play" aria-label="Play video: Video: Load testing on the Google Cloud Platform (loads YouTube)" href="https://www.youtube.com/watch?v=oYTo0jwRfMo" data-yt="oYTo0jwRfMo" data-yt-title="Video: Load testing on the Google Cloud Platform"&gt;
+&lt;img src="https://i.ytimg.com/vi/oYTo0jwRfMo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer"&gt;
+&lt;span class="yt-btn" aria-hidden="true"&gt;&lt;svg viewBox="0 0 24 24" width="28" height="28"&gt;&lt;path fill="currentColor" d="M8 5v14l11-7z"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;span class="yt-label"&gt;Play video&lt;span class="vh"&gt;: Video: Load testing on the Google Cloud Platform&lt;/span&gt; &lt;span class="yt-note"&gt;· loads YouTube&lt;/span&gt;&lt;/span&gt;
+&lt;/a&gt;
+&lt;/figure&gt;
 &lt;p&gt;Anyone with a Flood subscription, including a free one, can use Google Cloud instances at no extra cost from Flood; however, GCP usage may incur separate costs.&lt;/p&gt;
 &lt;p&gt;GCP is the third cloud provider that we support at Flood, after &lt;a href="https://guides.flood.io/infrastructure/host-your-own-infrastructure/using-your-own-aws-account"&gt;Amazon Web Services&lt;/a&gt; and &lt;a href="https://guides.flood.io/infrastructure/host-your-own-infrastructure/using-your-own-azure-account"&gt;Microsoft Azure&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

@@ -15,3 +15,61 @@
 #header-post #toc {
   pointer-events: auto;
 }
+
+/*
+ * Code blocks. The site only ships the dark colour scheme, so these use a
+ * panel darker than the page (#1d1f21) with a solid border and a red accent
+ * on the left edge. Hugo's highlighter writes inline colours (Monokai) on
+ * `.highlight pre`; the background is overridden here so every block looks
+ * the same, and the token colours stay as they are (legible on the dark panel).
+ */
+pre,
+.highlight pre {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.2rem 0;
+  padding: 14px 18px;
+  border: 1px solid #34373d;
+  border-left: 4px solid #ec2127;
+  border-radius: 6px;
+  background: #121316 !important;
+  color: #e6e7e8;
+  font-size: 13px;
+  line-height: 22px;
+  -webkit-border-radius: 6px;
+}
+
+pre code,
+.highlight pre code {
+  display: block;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  white-space: pre;
+}
+
+/* Hugo wraps highlighted blocks in .highlight: let the inner pre be the panel. */
+.highlight {
+  overflow: visible;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+
+.highlight pre {
+  margin: 1.2rem 0;
+}
+
+/* Inline code: a light chip, quieter than a block. */
+:not(pre) > code {
+  padding: 1px 6px;
+  border: none;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.09);
+  color: #f0b4b6;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.9em;
+  -webkit-border-radius: 4px;
+}

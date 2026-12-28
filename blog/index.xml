@@ -372,6 +372,7 @@
 &lt;p&gt;So, what predicts a blunder best? All three together: context, evaluation, telemetry.&lt;/p&gt;
 &lt;figure class="fig"&gt;&lt;img src="https://nicolevanderhoeven.com/assets/20261207-oss-japan-02-speakers.jpg" alt="Nicole van der Hoeven and Sonal Gaud smiling at the Open Source Summit Japan lectern" width="1506" height="2000" loading="lazy" decoding="async"&gt;&lt;/figure&gt;&lt;h2 id="links" data-title="Links"&gt;Links&lt;/h2&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://nicolevanderhoeven.com/blog/20261228-the-observability-gambit-telemetry-difficulty-and-evaluation-as-predictors-of-llm-chess-blunders/"&gt;Findings write-up: The Observability Gambit: Telemetry, Difficulty and Evaluation as Predictors of LLM Chess Blunders&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=jLAEidpfwxE"&gt;Recording: The Observability Gambit: Can Traces Predict When an LLM Blunders? - N. van der Hoeven &amp;amp; S. Gaud&lt;/a&gt;, on the Linux Foundation&amp;rsquo;s YouTube channel&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://gra.fan/gambitslides"&gt;Slides&lt;/a&gt;, on Grafana Play&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://nicolevanderhoeven.com/projects/observability-gambit/"&gt;Observability Gambit project page&lt;/a&gt;&lt;/li&gt;
